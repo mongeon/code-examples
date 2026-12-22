@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Fields.Api/Fields.Api.csproj" />
+  <Project Path="Fields.AppHost/Fields.AppHost.csproj" />
+  <Project Path="Fields.AspireTests/Fields.AspireTests.csproj" />
+  <Project Path="Fields.ServiceDefaults/Fields.ServiceDefaults.csproj" />
+  <Project Path="Fields.TestcontainersTests/Fields.TestcontainersTests.csproj" />
+</Solution>
