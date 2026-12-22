@@ -66,9 +66,8 @@ builder.AddProject<Projects.Web>("web")
 
 ```csharp
 builder.AddOllamaApiClient("chat")
-    .AddChatClient()
+    .AddChatClient(otel => otel.EnableSensitiveData = builder.Environment.IsDevelopment())
     .UseFunctionInvocation()
-    .UseOpenTelemetry(configure: t => t.EnableSensitiveData = builder.Environment.IsDevelopment())
     .UseLogging();
 ```
 
@@ -91,7 +90,7 @@ Browser (Blazor chat)
 └─────────────────────┘
 ```
 
-Because the chat client runs through `UseOpenTelemetry()`, every model call shows up in the dashboard's **Traces** tab with timing and token counts.
+Because `AddChatClient` already adds OpenTelemetry, every model call shows up in the dashboard's **Traces** tab with timing and token counts.
 
 ## Troubleshooting
 

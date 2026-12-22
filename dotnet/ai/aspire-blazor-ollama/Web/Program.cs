@@ -10,10 +10,10 @@ builder.AddServiceDefaults();
 // build an IChatClient (and the full Microsoft.Extensions.AI pipeline) on top of it. No URL,
 // no port, no hard-coded config: Aspire supplies the connection string via service discovery.
 builder.AddOllamaApiClient("chat")
-    .AddChatClient()
-    .UseFunctionInvocation()
+    // AddChatClient already adds OpenTelemetry: calling UseOpenTelemetry() too would record each call twice.
     // EnableSensitiveData logs prompts/responses in traces — handy in dev, avoid in prod.
-    .UseOpenTelemetry(configure: t => t.EnableSensitiveData = builder.Environment.IsDevelopment())
+    .AddChatClient(otel => otel.EnableSensitiveData = builder.Environment.IsDevelopment())
+    .UseFunctionInvocation()
     .UseLogging();
 
 // Add services to the container.
