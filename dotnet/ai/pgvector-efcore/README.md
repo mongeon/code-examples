@@ -2,7 +2,7 @@
 
 A console app that searches the posts of a blog by meaning. The titles and descriptions of the posts are in `posts.json`, the embeddings come from Ollama, and PostgreSQL stores them with the [pgvector](https://github.com/pgvector/pgvector) extension.
 
-Companion code for the blog post [La recherche vectorielle en .NET avec PostgreSQL et pgvector](https://gabrielmongeon.ca/2027/01/recherche-vectorielle-dotnet-postgresql-pgvector/) (published on January 19, 2027).
+Companion code for the blog post [Vector search in .NET with PostgreSQL and pgvector](https://gabrielmongeon.ca/en/2027/01/dotnet-vector-search-postgresql-pgvector/), also available [in French](https://gabrielmongeon.ca/2027/01/recherche-vectorielle-dotnet-postgresql-pgvector/) (published on January 19, 2027).
 
 ## Project Structure
 
