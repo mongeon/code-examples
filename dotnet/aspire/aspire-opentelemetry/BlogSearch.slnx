@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BlogSearch.Api/BlogSearch.Api.csproj" />
+  <Project Path="BlogSearch.AppHost/BlogSearch.AppHost.csproj" />
+  <Project Path="BlogSearch.ServiceDefaults/BlogSearch.ServiceDefaults.csproj" />
+  <Project Path="BlogSearch.Web/BlogSearch.Web.csproj" />
+</Solution>

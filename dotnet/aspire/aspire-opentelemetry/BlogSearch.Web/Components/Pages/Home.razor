@@ -1,0 +1,45 @@
+@page "/"
+@inject IHttpClientFactory HttpClientFactory
+
+<PageTitle>Recherche</PageTitle>
+
+<h1>Chercher un article</h1>
+
+<form>
+    <input name="q" value="@Query" aria-label="Recherche" />
+    <button>Chercher</button>
+</form>
+
+@if (_results is not null)
+{
+    <ul>
+        @foreach (var result in _results)
+        {
+            <li><a href="@result.Url">@result.Title</a> (@result.Distance.ToString("F2"))</li>
+        }
+    </ul>
+
+    @if (_results.Length == 0)
+    {
+        <p>Aucun article trouvé.</p>
+    }
+}
+
+@code {
+    private SearchResult[]? _results;
+
+    [SupplyParameterFromQuery(Name = "q")]
+    private string? Query { get; set; }
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (!string.IsNullOrWhiteSpace(Query))
+        {
+            var api = HttpClientFactory.CreateClient("api");
+            _results = await api.GetFromJsonAsync<SearchResult[]>(
+                $"/search?q={Uri.EscapeDataString(Query)}");
+        }
+    }
+
+    private record SearchResult(string Title, string Url, double Distance);
+}

@@ -1,0 +1,806 @@
+[
+  {
+    "title": "New blog version / Nouvelle version",
+    "description": "Ceci est mon premier post de mon nouveau site. Celui-ci va être plus orienté vers la technologie que le précédent.",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/02/new-blog-version-nouvelle-version/"
+  },
+  {
+    "title": "Atlassian à faible prix et pour une bonne cause",
+    "description": "Comme Frédérick le mentionne, Atlassian offre certains de leurs produits (Jira, Confluence, GreenHopper, Bamboo, FishEye et Crowd) à seulement 10$ chaque!",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/02/atlassian-%C3%A0-faible-prix-et-pour-une-bonne-cause/"
+  },
+  {
+    "title": "Visual Studio 2010 RC 1",
+    "description": "Microsoft a publié la version candidate (RC 1) de Visual Studio 2010. Cette version gratuite est disponible ici. Vous pouvez commencer à expérimenter cette nouvelle version avant la sortie officielle.",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/02/visual-studio-2010-rc-1/"
+  },
+  {
+    "title": "Utiliser ODP.Net 9 et 11 sur la même machine.",
+    "description": "Si vous désirez utiliser en paralèlle l'ODP.Net 9 et 11 d'Oracle, vous devez absolument désinstaller du GAC la version 9 de Oracle.DataAccess. Moi cela me bloquait lorsque je voulais utiliser les outils graphiques de VS2008 (Server Explorer et DevExpress)",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/02/utiliser-odp.net-9-et-11-sur-la-m%C3%AAme-machine./"
+  },
+  {
+    "title": "SqlDataSource et ORA-01036 Illegal variable name/number",
+    "description": "Si jamais vous utiliser le composant ODP.Net d'Oracle avec le SqlDataSource et que vous obtener l'erreur ORA-01036 Illegal variable name/number, cela est principalement dû au fait que votre nombre de paramètres ne correspond pas au nombre de votre requête Insert, Update ou Delete. J'ai eu ce problèm",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/02/sqldatasource-et-ora-01036-illegal-variable-name-number/"
+  },
+  {
+    "title": "XKCD a raison...",
+    "description": "Alex a épinglé 2 organigrammes XKCD qui sont plus qu'exacts et je pense que je devrais les republier ici :",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/03/xkcd-a-raison/"
+  },
+  {
+    "title": "Orchard Project - Applications et composants réutilisables pour ASP.NET",
+    "description": "Le Orchard Project a pour but de créer une application et des composants réutilisable à l'aide de ASP.NET. De plus, à court terme, celui-ci fournira une application CMS basée sur le .NET.",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/03/orchard-project-applications-et-composants-r%C3%A9utilisables-pour-asp.net/"
+  },
+  {
+    "title": "Orchard Project sur Web Platform Installer",
+    "description": "Le Orchard Project peut maintenant être installé via le Web Platform Installer (WebPI). Vous n'avez qu'à suivre les instructions!!",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/03/orchard-project-sur-web-platform-installer/"
+  },
+  {
+    "title": "ASP.Net Path",
+    "description": "Utiliser Url.Content pour obtenir le bon chemin d'un script en ASP.NET MVC, d'après un billet de Rick Strahl",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/03/asp.net-path/"
+  },
+  {
+    "title": "La version RC de VS2010 expirera dans 3 semaines",
+    "description": "Si vous affichez le formulaire À propos de VS2010 RC, vous verrez que votre version expirera bientôt, et pour moi, ce sera juste à temps pour acheter (ou télécharger) la version RTM !",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/03/la-version-rc-de-vs2010-expirera-dans-3-semaines/"
+  },
+  {
+    "title": "Je suis Geek...",
+    "description": "Voici la preuve, selon le site Great White Snark: Je suis intelligent et obsédée, mais je crois que j'ai tendance à tirer vers le nerd aussi.",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/03/je-suis-geek/"
+  },
+  {
+    "title": "Visual Studio 2010 maintenant disponible",
+    "description": "VS2010 est maintenant disponible (Trial, Expresset pour les abonnés à MSDN). Scott Hanselmana écrit unexcellent articlerésumant toutes les nouvelles fonctionnalités de cette nouvelle mouture, à vous de jouer maintenant!",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/04/visual-studio-2010-maintenant-disponible/"
+  },
+  {
+    "title": "Les posters des raccourcis clavier VS2010 disponibles",
+    "description": "Les posters (en anglais seulement) des raccourcis clavier pour Visual Studio 2010 sont maintenant disponibles(C++,C,F et VB).",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/04/les-posters-des-raccourcis-clavier-vs2010-disponibles/"
+  },
+  {
+    "title": "ResourceBlender",
+    "description": "ResourceBlender est un utilitaire permettant de faire la traduction de vos chaînes de caractères très aisément (vous pouvez même utiliser Google Translate automatiquement, si vous être paresseux ou n'avez pas de haut standard de qualité de traduction).",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/05/resourceblender/"
+  },
+  {
+    "title": "La version RC de VS2010 expirera le 30 juin 2010",
+    "description": "Comme je l'ai dit dans un post précédent, la version RC de VS2010 ne durera pas éternellement, il semble que toutes les versions RC expireront le 30 juin 2010. Assurez-vous donc de mettre à jour votre version ou d'obtenir les éditions Express (C, VB, C++, Développeur Web et Windows Phone) !",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/05/la-version-rc-de-vs2010-expirera-le-30-juin-2010/"
+  },
+  {
+    "title": "BlogEngine.Net 1.6.1.0 maintenant disponible.",
+    "description": "Une nouvelle version de mon engin de blogue vient de paraitre. Je vais attendre un peu, car les modifications sont mineures:",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/05/blogengine.net-1.6.1.0-maintenant-disponible./"
+  },
+  {
+    "title": "Composite Application Library (PRISM) et Silverlight(WPF)",
+    "description": "Depuis quelques temps, j'expérimente avec Silverlight et PRISM. Si vous êtes curieux comme moi voici quelques liens pour vous aider à commencer:",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/05/composite-application-library-prism-et-silverlightwpf/"
+  },
+  {
+    "title": "Le TextFieldParser",
+    "description": "Éric Moreau à écrit un article sur une composante intéressante que je ne connaissais pas (disponible depuis le 2.0): le TextFieldParser. Celle-ci fournit des méthodes et des objets permettant de parcourir les fichiers texte structurés (i.e. .CSV).",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/05/le-textfieldparser/"
+  },
+  {
+    "title": "Je suis Geek... (la suite)",
+    "description": "J'avais précédemment parler de la différence entre Geek et Nerd, mais voici une vision commune du Geek et du Nerdpar XKCD:",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/05/je-suis-geek...-la-suite/"
+  },
+  {
+    "title": "Visual Studio Power Tools, Code Compare et PowerCommands",
+    "description": "Voici une collection d'outils/plugins/utilitaires permettant de travailler encore plus efficacement avec VS2010, voici les 3 que j'installe avec VS2010. Puisque vous y êtes, allez donc faire un tour sur le Visual Studio Gallery, vous allez sûrement trouver quelque chose d'intéressant!",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/06/visual-studio-power-tools-code-compare-et-powercommands/"
+  },
+  {
+    "title": "PRISM et les contrôles Telerik RadControls for WPF",
+    "description": "Depuis quelques temps, j'ai eu la chance d'expérimenter PRISM et j'aime bien ce que ce dernier apporte. Mais j'utilise aussi certains contrôles de Telerik pour WPF, en faisant quelques recherches, j'ai remarqué que Telerik à mis à même sa documentationdes éléments sur PRISM.",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/06/prism-et-les-contr%C3%B4les-telerik-radcontrols-for-wpf/"
+  },
+  {
+    "title": "Collection observable surveillant les modifications aux items",
+    "description": "J'ai été confronté à une situation lors d'un développement d'une application WPF qui utilisait la classe ObservableCollection, voici la description:",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/06/collection-observable-surveillant-les-modifications-aux-items/"
+  },
+  {
+    "title": "Métadonnées de fichiers Multimédia",
+    "description": "En récupérant une liste de fichiers multimédia, je me suit retrouvé avec une liste de fichiers à 4 caractères et qui ne signifiait rien. Grrr.... J'ai alors décidé de faire un petit utilitaire pour me permettre de renommer les fichiers selon un pattern que j'avais déjà sur ma machine selon l'artiste",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/07/m%C3%A9tadonn%C3%A9es-de-fichiers-multim%C3%A9dia/"
+  },
+  {
+    "title": "Personnalisation du DataGridView",
+    "description": "J'ai mis en ligne deux fichiers source permettant d'ajouter une colonne de type \"Barre de progression\" à un DataGridView.",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/07/personnalisation-du-datagridview/"
+  },
+  {
+    "title": "Les posters des raccourcis clavier VS2010 mis à jour.",
+    "description": "Les posters (en anglais seulement) des raccourcis clavier pour Visual Studio 2010 ont été mis à jour(C++,C,F et VB).",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/07/les-posters-des-raccourcis-clavier-vs2010-mis-%C3%A0-jour./"
+  },
+  {
+    "title": "Comment créer vos règles StyleCop",
+    "description": "StyleCop est un outil gratuit de Microsoft permettant de vérifier le style de votre code (ou celui des autres). De plus, StyleCop est maintenant offert en Open Source (sur Codeplex), donc je vous conseille fortement de regarder l’implémentation des règles par défaut pour vous aider à créer les vôtre",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/08/comment-cr%C3%A9er-vos-r%C3%A8gles-stylecop/"
+  },
+  {
+    "title": "Beta de Orchard Project",
+    "description": "La version 0.5 beta du projet Orchard vient d’être mis en ligne. Voici 4 points que j’aime vraiment de cet engin:",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/08/beta-de-orchard-project/"
+  },
+  {
+    "title": "Dévoilement de Microsoft LightSwitch",
+    "description": "Microsoft vient de dévoiler LightSwitch, un outils de développement d’application d’entreprise sans avoir à toucher au code. Jason Zander en fait une excellente introduction sur son site.",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/08/d%C3%A9voilement-de-microsoft-lightswitch/"
+  },
+  {
+    "title": "Chargement paresseux des images avec BlogEngine.Net",
+    "description": "Voici un petit script permettant de charger seulement les images lorsque ceux-ci sont affichés sur un site BlogEngine.Net ou communément Lazy Loading.",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/08/chargement-paresseux-des-images-avec-blogengine.net/"
+  },
+  {
+    "title": "LightSwitch Beta 1 maintenant disponible",
+    "description": "[![vslightswitchbetalogo\\[1\\]](/img/vslightswitchbetalogo%5B1%5Dthumb.png \"vslightswitchbetalogo[1]\")](/img/vslightswitchbetalogo%5B1%5D.png)",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/08/lightswitch-beta-1-maintenant-disponible/"
+  },
+  {
+    "title": "Microsoft Ribbon en WPF maintenant disponible",
+    "description": "[![0434.Simple-WPF-Ribbon-Application-UI-built-using-the-Project-Template\\[1\\]](/img/0434.Simple-WPF-Ribbon-Application-UI-built-using-the-Project-Template%5B1%5Dthumb.png \"0434.Simple-WPF-Ribbon-Application-UI-built-using-the-Project-Template[1]\")](/img/0434.Simple-WPF-Ribbon-Application-UI-built-u",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/08/microsoft-ribbon-en-wpf-maintenant-disponible/"
+  },
+  {
+    "title": "Les outils Windows Phone 7 Developer disponible",
+    "description": "Les outils pour développer pour le Windows Phone 7 sont maintenant disponible en version finale. Vous pouvez les télécharger ici. Pour plus d’infos, lisez l’excellent article de Scott.",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/09/les-outils-windows-phone-7-developer-disponible/"
+  },
+  {
+    "title": "eBook gratuit: Moving to Microsoft Visual Studio 2010",
+    "description": "Merci à Éric d’avoir publié la nouvelle. Un livre de plus de 300 pages gratuit, c’est pas tout les jours que vous allez avoir cela!",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/09/ebook-gratuit-moving-to-microsoft-visual-studio-2010/"
+  },
+  {
+    "title": "Important: Trou de sécurité ASP.Net!",
+    "description": "Pour tout ceux qui ont des sites ASP.Net, toutes versions confondus, veuillez porter une attention particulière à ce problème de sécurité: détails sur cette entrée de ScottGu.",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/09/important-trou-de-s%C3%A9curit%C3%A9-asp.net/"
+  },
+  {
+    "title": "48 applications gratuites de Microsoft",
+    "description": "Je viens de tomber sur un article de Tech Radar proposant 48 applications gratuites de Microsoft et qui sont souvent peu connus. Tel que Expression Encoder et Windows Steady State!",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/09/48-applications-gratuites-de-microsoft/"
+  },
+  {
+    "title": "ASP.Net: Comment exploiter la vulnérabilité",
+    "description": "Comme je l’avais souligné précédemment, une vulnérabilité d’ASP.Net peut être exploité par des personnes malveillantes. Voici une démo l’exploitant sur la plateforme DotNetNuke.",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/09/asp.net-comment-exploiter-la-vuln%C3%A9rabilit%C3%A9/"
+  },
+  {
+    "title": "[VS2010 Tips] Insertion multi-lignes",
+    "description": "En lisant l’article de MSDN permettant de convertir des applications VBA en C 4.0, je me suis rappelé la fameuse fonction ALT+[Sélection] permettant d’insérer le même texte/code sur plusieurs ligne à la fois. Alors, voici la version française de cette partie de l’article:",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/10/vs2010-tips-insertion-multi-lignes/"
+  },
+  {
+    "title": "De retour du Népal",
+    "description": "Après 4 semaines de vacances, me voici maintenant de retour à la maison. Il faut dire que ce n’est pas nécessairement des vacances de tout repos que de se rendre à l’autre bout du monde et de se rendre au pied du sommet le plus haut au monde!",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/11/de-retour-du-n%C3%A9pal/"
+  },
+  {
+    "title": "Livre français sur le C#",
+    "description": "Pour tout ceux qui ont de la difficulté avec la langue de Shakespeare, Gilles Tourreau (un autre MVP) à sortie récemment un livre sur le C en français! Et dieu sait à quel point les livres techniques francophone sont plutôt rares!",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/11/livre-fran%C3%A7ais-sur-le-c/"
+  },
+  {
+    "title": "Arrière-plan Visual Studio 2010 Wallpapers",
+    "description": "Si vous voulez montrer votre admiration pour VS2010, le site VS2010WallPapers (non-affiliés avec Microsoft) permet de choisir parmi des dizaines de concepts, dont certains sont très beau!",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/12/arri%C3%A8re-plan-visual-studio-2010-wallpapers/"
+  },
+  {
+    "title": "Documentation de référence",
+    "description": "Dans l’édition de novembre de MSDN Magazine, Peter Gruenbaum explique comment écrire une bonne documentation de référence pour les APIs dans sont article intitulé “A Coder’s Guide to Writing API Documentation”.",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/12/documentation-de-r%C3%A9f%C3%A9rence/"
+  },
+  {
+    "title": "SharePoint peut vous amenez à Disney",
+    "description": "SharePoint peut vous amenez à Disney!",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/12/sharepoint-peut-vous-amenez-%C3%A0-disney/"
+  },
+  {
+    "title": "Pyxis 2–Un OS pour le .Net Micro Framework",
+    "description": "Pyxis 2 est un OS roulant sous .Net Micro Framework (NETMF). Il peut rouler (théoriquement) sur toute les plateforme NETMF, mais il est présentement configuré que pour les produits de GHI Electronics (Tinyclr.com).",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/12/pyxis-2un-os-pour-le-.net-micro-framework/"
+  },
+  {
+    "title": "C# 5.0 : Programmation asynchrone",
+    "description": "Pour ceux qui ne sont pas au courant, vous pouvez télécharger le Visual Studio Async CTP pour avoir un aperçu de ce qui s’en vient dans le monde asynchrone! Ce n’est que la version CTP, donc entre cette version et la version officiel, il peut y avoir du changement.",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/12/c-5.0-programmation-asynchrone/"
+  },
+  {
+    "title": "J’ai reçu mon Fez Domino",
+    "description": "Après quelques semaines d’attentes, j'ai reçu mon Fez Domino commandé via RobotShop!",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/12/jai-re%C3%A7u-mon-fez-domino/"
+  },
+  {
+    "title": "ExoPC disponible dans le Microsoft Store",
+    "description": "La tablette ExoPC Slate, roulant sous Windows 7, provenant de Rimouski est maintenant disponible dans le Microsoft Store ou dans certains magasins Microsoft américains (je ne crois pas qu’il y en ai au Canada), cela va donner un sérieux coup de pouce à l’entreprise québécoise! Plus de détails sur le",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/12/exopc-disponible-dans-le-microsoft-store/"
+  },
+  {
+    "title": "La Machine",
+    "description": "Dans une publication précédente, je vous disait que j’avais acquis un FEZ Domino. J’ai donc entrepris le projet de me monter une plateforme robotique à partir de celle-ci et ainsi l’améliorer avec le temps. Donc voici le début de La Machine.",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/12/la-machine/"
+  },
+  {
+    "title": "Microsoft Gadgeteer",
+    "description": "Microsoft Gadgeteer permet de créer rapidement des prototypes électroniques avec le .NET Micro Framework",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/12/microsoft-gadgeteer/"
+  },
+  {
+    "title": "J’ai reçu un Windows Phone 7",
+    "description": "Bon, il n’est peut-être pas connecté à un réseau cellulaire et il est peut-être de seconde main, mais j’ai reçu hier un Samsung Taylor pour le développement de Windows Phone 7 (WP7)!",
+    "year": 2010,
+    "url": "https://gabrielmongeon.ca/2010/12/jai-re%C3%A7u-un-windows-phone-7/"
+  },
+  {
+    "title": "Microsoft MVP 2011",
+    "description": "[![microsoftmvplogo\\[1\\]](/img/microsoftmvplogo%5B1%5Dthumb.png \"microsoftmvplogo[1]\")](/img/microsoftmvplogo%5B1%5D.png)Pour une quatrième année consécutive, j’ai reçu le Microsoft Most Valuable Professional Award dans la catégorie Visual C.",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/01/microsoft-mvp-2011/"
+  },
+  {
+    "title": "BlogEngine.Net 2.0 est maintenant disponible",
+    "description": "BlogEngine.Net vient de rendre disponible la version 2.0 de leur engin, celui même qui roule ce site. Vous pouvez voir toutes les nouvelles fonctions ici.",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/01/blogengine.net-2.0-est-maintenant-disponible/"
+  },
+  {
+    "title": "Version 1.0 d’Orchard",
+    "description": "Le projet Orchard a récemment sorti la version 1.0 de leur produit. J’en avais parlé précédemment ici, je me suis permis de l’installer de nouveau.",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/02/version-1.0-dorchard/"
+  },
+  {
+    "title": "SharePoint Summit 2011–Québec",
+    "description": "Je serai présent au SharePoint Summit à Québec (11 et 12 avril) comme conférencier et exposant avec Alcero.",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/02/sharepoint-summit-2011qu%C3%A9bec/"
+  },
+  {
+    "title": "Émulateur GPS pour Windows Phone",
+    "description": "Si jamais vous développé des applications pour Windows Phone utilisant la localisation, il y a un émulateur de GPS vous permettant de simuler le mouvement et ainsi tester votre application sans sortir dehors avec votre téléphone.",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/02/%C3%A9mulateur-gps-pour-windows-phone/"
+  },
+  {
+    "title": "Suivre les MVP en direct",
+    "description": "C’est présentement le Microsoft MVP Summit 2011, vous pouvez suivre les MVP sur Twitter via MVPTweets.com.",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/03/suivre-les-mvp-en-direct/"
+  },
+  {
+    "title": "Windows 7 et Windows Server 2008 R2 SP1",
+    "description": "Le service pack 1 pour Windows 7 est maintenant disponible. Si vous avez les mises à jour automatique d’activé, vous allez le recevoir bientôt si ce n’est pas déjà fait ou sinon allez vers ce site.",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/03/windows-7-et-windows-server-2008-r2-sp1/"
+  },
+  {
+    "title": "SP2010 et SL: ClientContext.Current est null",
+    "description": "Lorsque l’on utilise Silverlight pour développer des web parts pour SharePoint 2010, on risque d’utiliser le Client Object Model pour Silverlight pour accéder aux données de SharePoint. Mais qu’arrive t’il si on essaie de sortir de la web part Silverlight et par exemple mettre Silverlight dans une b",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/03/sp2010-et-sl-clientcontext.current-est-null/"
+  },
+  {
+    "title": "Visual Studio 2010 Service Pack 1",
+    "description": "Le SP1 de Visual Studio 2010 est maintenant prêt à être téléchargé! Les abonnées de MSDN peuvent allez le télécharger avec leur compte tandis que les autres devront attendre jeudi le 10 mars pour l’obtenir.",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/03/visual-studio-2010-service-pack-1/"
+  },
+  {
+    "title": "Es-ce que vous connaissez Fritzing?",
+    "description": "En regardant un peu les outils de prototypage pour mon Fez Domino, je suis tombé sur Fritzing, un logiciel permettant de schématiser votre circuit électrique très aisément! Voici un résumé:",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/03/es-ce-que-vous-connaissez-fritzing/"
+  },
+  {
+    "title": "Supportez le SharePoint Overflow",
+    "description": "Si vous développer/configurer pour SharePoint et que vous utiliser aussi Stack Overflow (sinon allez voir à quoi cela ressemble!), supporter la cause de SharePoint Overflow: Bon support!",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/03/supportez-le-sharepoint-overflow/"
+  },
+  {
+    "title": "J’ai reçu mon Fez Panda II et un LCD",
+    "description": "J’ai enfin reçu mon Fez Panda II, roulant sous NETMF évidemment, de Ghi Electronics après avoir dépensé un certificat cadeau que j’avais gagné sur TinyClr.com!",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/03/jai-re%C3%A7u-mon-fez-panda-ii-et-un-lcd/"
+  },
+  {
+    "title": "SharePoint Overflow Beta",
+    "description": "Comme je vous en avez parlé précédemment, SharePoint Overflow est maintenant rendu à l’étape du béta. Donc vous pouvez retrouver l’environnement de Stack Overflow que vous connaissez mais spécialisé dans tout ce qui touche à SharePoint.",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/04/sharepoint-overflow-beta/"
+  },
+  {
+    "title": "Un substitut pour .Net Reflector de Red Gate",
+    "description": "Si vous êtes comme moi, vous avez déjà utiliser .Net Reflector pour décompiler quelques classes .Net. Le produit est depuis quelques années une propriété de Red Gate qui gentiment éliminer la version gratuite pour la rendre payante. Je suis tombé cet article de Corey Roth où il parle que même la der",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/04/un-substitut-pour-.net-reflector-de-red-gate/"
+  },
+  {
+    "title": "Un autre substitut pour .Net Reflector de Red Gate",
+    "description": "Dans mon dernier post, je proposais un substitut pour .Net Reflector. Depuis, je suis tombé sur la version beta de JustDecompile de Telerik. L’outil semble efficace et bien conçu. On peut remarquer l’intérêt pour ce genre d’outil, car les remplacements ne ce sont pas fait attendre!",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/05/un-autre-substitut-pour-.net-reflector-de-red-gate/"
+  },
+  {
+    "title": "Guide pour l’expérience usager WP7",
+    "description": "Microsoft vient de publier le User Experience Design Guidelines for Windows Phonepour Mango (Windows Phone OS 7.1). Pour tout ceux qui développe pour WP7, c’est un must pour développer des applications agréables pour vos utilisateurs, car certains manque leur coup!",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/05/guide-pour-lexp%C3%A9rience-usager-wp7/"
+  },
+  {
+    "title": "SharePoint 2010 and VS2010: Scripts de post-déploiement",
+    "description": "Exécuter en 64 bits un script PowerShell de post-déploiement SharePoint 2010 depuis Visual Studio 2010, avec MSBuild",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/05/sharepoint-2010-and-vs2010-scripts-de-post-d%C3%A9ploiement/"
+  },
+  {
+    "title": "Vidéo de Windows 8!",
+    "description": "Voici la prochaine génération de Windows, Windows 8, idéal pour les tablettes et si vous avez un Windows Phone, vous allez vous y retrouver facilement:",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/06/vid%C3%A9o-de-windows-8/"
+  },
+  {
+    "title": "Microsoft Gadgeteer, le début",
+    "description": "À la fin de l’année dernière, j’avais publié que Microsoft Research travaillait sur un prototype de plateforme électronique roulant sous NETMF nommée Gadgeteer. Et bien il semble maintenant qu’il soit sorti de la phase de recherche pour “commercialiser” cette plateforme: Microsoft .NET Gadgeteer.",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/08/microsoft-gadgeteer-le-d%C3%A9but/"
+  },
+  {
+    "title": "SharePoint 2010: bogue avec WebConfigModification",
+    "description": "Lorsque vous désirez apporter des modifications au fichier web.config de votre application SharePoint 2010, vous pouvez utiliser deux méthodes:",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/08/sharepoint-2010-bogue-avec-webconfigmodification/"
+  },
+  {
+    "title": "Je serai au SPC2011",
+    "description": "Je serai présent à SharePoint Conference 2011 à Anaheim la semaine prochaine. Cet évènement, organisé par Microsoft, est dédié à promouvoir les SharePoint et les technologies associées.",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/09/je-serai-au-spc2011/"
+  },
+  {
+    "title": "Outil graphique pour Powershell SharePoint",
+    "description": "Microsoft a lancé le Windows PowerShell Command Builder for Microsoft SharePoint 2010 Products and Microsoft Office 365 vous permettant de créé des commandes Powershell de façon graphique et plus aisément que si vous aviez à les taper vous même.",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/10/outil-graphique-pour-powershell-sharepoint/"
+  },
+  {
+    "title": "StackOverflow en français",
+    "description": "Il y a plus d’un an j’ai proposé, sur le nouvellement créé Stack Exchange Area 51, d’avoir une version de Stack Overflow pour les développeurs francophones. À ma grande surprise, les développeurs francophones ont suivi cette proposition et elle est maintenant dans la phase de “Commitment”, ou d’enga",
+    "year": 2011,
+    "url": "https://gabrielmongeon.ca/2011/11/stackoverflow-en-fran%C3%A7ais/"
+  },
+  {
+    "title": "Microsoft MVP C# 2012",
+    "description": "Pour une cinquième année consécutives, j’ai été renouvelé comme Microsoft MVP Visual C! Même s’il n’y a pas d’anneau sur mon trophée pour le prouver…",
+    "year": 2012,
+    "url": "https://gabrielmongeon.ca/2012/01/microsoft-mvp-c-2012/"
+  },
+  {
+    "title": "Microsoft et UserVoice",
+    "description": "Depuis quelques temps maintenant, Microsoft utilise la plateforme UserVoice pour obtenir différents feedback sur leurs produits, et principalement ceux pour développeurs. La plateforme UserVoice est excellente pour ce genre de tâche et me semble plus transparente que Connect, qui est encore utilisé ",
+    "year": 2012,
+    "url": "https://gabrielmongeon.ca/2012/01/microsoft-et-uservoice/"
+  },
+  {
+    "title": "Ma première App – Sports MTL",
+    "description": "Après quelques mois d’essai avec la programmation pour Windows Phone 7, mais sans vraiment publier l’application, j’ai décidé d’essayer de me lancer dans une application qui allait être publier: Sports MTL. Une application permettant de connaitre l’état des différents lieux de loisirs/sports tel que",
+    "year": 2012,
+    "url": "https://gabrielmongeon.ca/2012/01/ma-premi%C3%A8re-app-sports-mtl/"
+  },
+  {
+    "title": "Publicités pour Windows Phone 7",
+    "description": "Lorsque l’on développe des applications, on veut toujours rentabiliser notre investissement et même peut-être faire un peu de profit. Avec Windows Phone 7 (WP7) il y a 2 méthodes pour généré des revenus: l’achat de l’app et par l’affichage d’annonce. Cet article s’intéresse à la seconde méthode.",
+    "year": 2012,
+    "url": "https://gabrielmongeon.ca/2012/02/publicit%C3%A9s-pour-windows-phone-7/"
+  },
+  {
+    "title": "WP7 App: InterUrbain",
+    "description": "Voici une seconde application de mon cru: InterUrbain.",
+    "year": 2012,
+    "url": "https://gabrielmongeon.ca/2012/03/wp7-app-interurbain/"
+  },
+  {
+    "title": "Visual Studio 11: Attributs Caller",
+    "description": "Une des nouveautés de Visual Studio 11 et du framework 4.5 sont les attributs Caller:",
+    "year": 2012,
+    "url": "https://gabrielmongeon.ca/2012/03/visual-studio-11-attributs-caller/"
+  },
+  {
+    "title": "IRON SharePoint",
+    "description": "Quatre collègues chez Alcero et moi avons inscrit une équipe (Hot Box) pour la compétition IRON SharePoint de cette année au SharePoint Summit à Toronto. Nous allons construire une solution SharePoint en moins de trois jours pendant le sommet (14-16 mai) et présenter notre solution aux juges.",
+    "year": 2012,
+    "url": "https://gabrielmongeon.ca/2012/05/iron-sharepoint/"
+  },
+  {
+    "title": "Visual Studio 2012 lancé en septembre",
+    "description": "J’espère que vous vous amusez bien avec la version RC de Visual Studio 2012!!! La version finale va être lancé le 12 septembre prochain et Microsoft prépare un évènement virtuel pour souligner le tout. Rendez-vous au VisualStudioLaunch.com.",
+    "year": 2012,
+    "url": "https://gabrielmongeon.ca/2012/08/visual-studio-2012-lanc%C3%A9-en-septembre/"
+  },
+  {
+    "title": "Quoi de neuf?",
+    "description": "J’ai récemment croisé une vieille connaissance qui m’a demandé sur quoi que je travaillais présentement, ce qui m’a inspiré ce billet. Inquiété vous pas, je n’étalerai pas ma vie personnelle!",
+    "year": 2012,
+    "url": "https://gabrielmongeon.ca/2012/10/quoi-de-neuf/"
+  },
+  {
+    "title": "SharePoint 2013 RTM",
+    "description": "Microsoft a annoncé hier que les équipe d’Office et SharePoint ont remis la version 2013 RTM.",
+    "year": 2012,
+    "url": "https://gabrielmongeon.ca/2012/10/sharepoint-2013-rtm/"
+  },
+  {
+    "title": "Créer votre première application Services Mobile d’Azure",
+    "description": "Il est très facile de créer votre première application Windows 8, Windows Phone 8 ou iOS avec les outils Services Mobile d’Azure. Dans ce billet je vais démontrer comment créer une application exemple “ToDo”. En fait, cela va vous prendre plus de temps lire ce billet que d’exécuter les étapes de cel",
+    "year": 2012,
+    "url": "https://gabrielmongeon.ca/2012/11/cr%C3%A9er-votre-premi%C3%A8re-application-services-mobile-dazure/"
+  },
+  {
+    "title": "Productivity Power Tools 2012",
+    "description": "Les outils de productivités pour Visual Studio 2012 sont maintenant disponible. En plus des mêmes fonctionnalités que la version 2010, les nouveautés de cette version sont:",
+    "year": 2012,
+    "url": "https://gabrielmongeon.ca/2012/11/productivity-power-tools-2012/"
+  },
+  {
+    "title": ".NET Micro Framework et Gadgeteer a Alt.NET Montréal",
+    "description": "Le 25 février prochain je ferai une présentation intitulé .NET Micro Framework et .NET Gadgeteer: l’informatique embarqué à la portée de tous lors de la rencontre Alt.Net de Montréal. Je ferais un tour du Framework ainsi que de Gadgeteer à l’aide d’exemple: des trucs qui clignotent, bougent et donne",
+    "year": 2013,
+    "url": "https://gabrielmongeon.ca/2013/01/.net-micro-framework-et-gadgeteer-a-alt.net-montr%C3%A9al/"
+  },
+  {
+    "title": "Retour sur .NET Micro Framework et Gadgeteer à Alt.NET Montréal",
+    "description": "[![logoFooter\\[1\\]](/img/logoFooter%5B1%5Dthumb.jpg \"logoFooter[1]\")](/img/logoFooter%5B1%5D.jpg) Wow, une belle soirée: une audience attentive et intéressée. Voici quelques liens qui ont été discutés lors de la soirée:",
+    "year": 2013,
+    "url": "https://gabrielmongeon.ca/2013/02/retour-sur-.net-micro-framework-et-gadgeteer-%C3%A0-alt.net-montr%C3%A9al/"
+  },
+  {
+    "title": "On s’y remet?",
+    "description": "Après près de 1 an sans activités, ce blogue est presque sur le respirateur. Un nouvel emploi, la petite famille et d’autres éléments m’on tenu à l’écart. Mais je vais essayer de remédier à cela:",
+    "year": 2014,
+    "url": "https://gabrielmongeon.ca/2014/02/on-sy-remet/"
+  },
+  {
+    "title": "Patiner sur le Windows Store",
+    "description": "Après avoir fait une application similaire sur Windows Phone, je me suis amusé à faire une application similaire sur Windows 8: Patiner.",
+    "year": 2014,
+    "url": "https://gabrielmongeon.ca/2014/02/patiner-sur-le-windows-store/"
+  },
+  {
+    "title": "Politique de confidentialité pour Windows Store",
+    "description": "Je connaissais le requis d’une politique de confidentialité pour le Windows Store (requis 4.1.1), mais lors de la publication de mon application elle me fut refusé sur la base que je devais absolument fournir cette politique car j’utilisais la connexion Internet. Donc même si vous ne récolté pas d’i",
+    "year": 2014,
+    "url": "https://gabrielmongeon.ca/2014/02/politique-de-confidentialit%C3%A9-pour-windows-store/"
+  },
+  {
+    "title": "C# et JSON",
+    "description": "Si vous devez utiliser des données formatées avec le standard JSON, voici un truc simple pour démarrer (mais vous pouvez complexifier à votre guise ;)). J’utilise pour ce faire l’extension Web Essentials et le package NuGet Json.NET. Le fichier données JSON que j’utilise est celui-ci: Fichier exempl",
+    "year": 2014,
+    "url": "https://gabrielmongeon.ca/2014/04/c-et-json/"
+  },
+  {
+    "title": "Date du changement d’état dans TFS Scrum",
+    "description": "En voulant bénéficier des nouveaux graphiques de tendances dans TFS 2013.4, je me suis rendu compte que la date du changement d’état n’était pas ajouter au template des items dans le template Scrum de TFS. Je devais me résoudre à prendre la date de modification, mais celle-ci fausse les résultats po",
+    "year": 2015,
+    "url": "https://gabrielmongeon.ca/2015/01/date-du-changement-d%C3%A9tat-dans-tfs-scrum/"
+  },
+  {
+    "title": "Exclure des fichiers ou répertoire lors de la publication",
+    "description": "Dans un de mes projets, j’utilise un site ASP.Net MVC pour communiquer avec Team Foundation Server (TFS) pour afficher des métriques/graphiques/rapports. Le site est hébergé sur le même serveur qui héberge TFS et lors de la publication il publie dans le fichier bin le fichier Microsoft.TeamFoundatio",
+    "year": 2015,
+    "url": "https://gabrielmongeon.ca/2015/02/exclure-des-fichiers-ou-r%C3%A9pertoire-lors-de-la-publication/"
+  },
+  {
+    "title": "Source personnalisée de NuGet pour MSBuild",
+    "description": "Si vous avez une source de données personnalisée pour vos package NuGet et que vous utiliser MSBuild pour vos solutions, MSBuild ne sera pas en mesure de restaurer ces packages. Pour y arriver sans ajouter des fichiers de configuration spécifiques à vos solutions .Net, il vous suffit d’ajouter un fi",
+    "year": 2015,
+    "url": "https://gabrielmongeon.ca/2015/04/source-personnalis%C3%A9e-de-nuget-pour-msbuild/"
+  },
+  {
+    "title": "Windows 10 + Raspberry Pi 3 + Display",
+    "description": "Je m’amuse depuis peu avec Windows 10 IOT et un Raspberry Pi alors je me suis procuré un écran tactile pour améliorer mon expérience. Voici mon setup actuel: - Raspberry Pi 3 - Rapsberry Pi 7” touch display - Raspberry Pi Clear Case - Windows 10 IOT Insider Edition",
+    "year": 2016,
+    "url": "https://gabrielmongeon.ca/2016/11/windows-10--raspberry-pi-3--display/"
+  },
+  {
+    "title": "Création d'un plugin Stream Deck",
+    "description": "Création d'un plugin pour Stream Deck, avec .Net et C#",
+    "year": 2022,
+    "url": "https://gabrielmongeon.ca/2022/04/cr%C3%A9ation-dun-plugin-stream-deck/"
+  },
+  {
+    "title": "Plugin Stream Deck pour Mattermost",
+    "description": "Un plugin Stream Deck pour Mattermost",
+    "year": 2022,
+    "url": "https://gabrielmongeon.ca/2022/04/plugin-stream-deck-pour-mattermost/"
+  },
+  {
+    "title": "Le Mot: Solveur",
+    "description": "Un utilitaire pour vous aider à résoudre Le Mot, la version française du jeu Wordle.",
+    "year": 2022,
+    "url": "https://gabrielmongeon.ca/2022/05/le-mot-solveur/"
+  },
+  {
+    "title": "Blazor 8",
+    "description": "Nouveautés passionnantes de C# et Blazor 8",
+    "year": 2024,
+    "url": "https://gabrielmongeon.ca/2024/05/blazor-8/"
+  },
+  {
+    "title": "Architecture interne : patterns, modélisation des données et extensibilité dans Mes Recettes",
+    "description": "Analyse approfondie de la structure en couches, de la modélisation et de la stratégie d’évolution de Mes Recettes.",
+    "year": 2025,
+    "url": "https://gabrielmongeon.ca/2025/09/mes-recettes-architecture-blazor-supabase/"
+  },
+  {
+    "title": "Mes Recettes : créer un index de recettes moderne avec Blazor WebAssembly et Supabase",
+    "description": "Comment j’ai combiné Blazor WebAssembly et Supabase pour construire une application légère et fortement typée d’indexation de recettes.",
+    "year": 2025,
+    "url": "https://gabrielmongeon.ca/2025/09/mes-recettes-blazor-supabase-overview/"
+  },
+  {
+    "title": "Qualité et livraison : tests, sécurité, performance et CI dans Mes Recettes",
+    "description": "Approche du projet pour la validation, la sécurité, l’optimisation des performances et l’automatisation de livraison.",
+    "year": 2025,
+    "url": "https://gabrielmongeon.ca/2025/09/mes-recettes-testing-security-performance/"
+  },
+  {
+    "title": "Moderniser les projets ASP.NET patrimoniaux en 2025",
+    "description": "Un guide pragmatique pour moderniser les projets ASP.NET Framework patrimoniaux en 2025 avec des stratégies étape par étape.",
+    "year": 2025,
+    "url": "https://gabrielmongeon.ca/2025/12/moderniser-projets-aspnet-patrimoniaux-2025/"
+  },
+  {
+    "title": "Développement IA local avec Ollama et .NET",
+    "description": "Un guide pratique pour exécuter des modèles IA localement avec Ollama et les intégrer dans des applications .NET pour la confidentialité, le contrôle des coûts et les capacités hors ligne.",
+    "year": 2025,
+    "url": "https://gabrielmongeon.ca/2025/12/developpement-ia-local-ollama-dotnet/"
+  },
+  {
+    "title": "Construire des agents IA avec Ollama et .NET",
+    "description": "Construisez des agents IA autonomes capables de raisonner, planifier et utiliser des outils avec Ollama et .NET—des appels d'outils simples aux systèmes multi-agents complexes.",
+    "year": 2025,
+    "url": "https://gabrielmongeon.ca/2025/12/agents-ia-ollama-dotnet/"
+  },
+  {
+    "title": "RAG local avec Ollama, LiteLLM et Qdrant",
+    "description": "Construire un pipeline RAG local avec Ollama, LiteLLM et Qdrant, de l'ingestion à l'évaluation.",
+    "year": 2025,
+    "url": "https://gabrielmongeon.ca/2025/12/rag-local-ollama-litellm-qdrant/"
+  },
+  {
+    "title": "15 ans de blogging : leçons apprises",
+    "description": "Réflexions sur 15 ans de blogging sur la technologie, la communauté et les leçons qui ont façonné mon parcours en tant que développeur et créateur de contenu.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/01/15-ans-blogging-lecons-apprises/"
+  },
+  {
+    "title": "Reconstruire mon archive de blog de 15 ans sans perdre sa mémoire",
+    "description": "Migration d'un blog de 15 ans de BlogEngine.NET vers Hugo + Azure Static Web Apps. Garder les URLs fonctionnelles, le contenu bilingue, et la publication simple.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/02/reconstruire-archive-blog-15-ans-hugo-azure-static-web-apps/"
+  },
+  {
+    "title": "Tour d'horizon de mes dépôts GitHub publics",
+    "description": "Un tour rapide de mes dépôts GitHub publics : le but de chaque projet, la techno utilisée, et lesquels sont archivés ou des forks.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/02/mes-depots-github/"
+  },
+  {
+    "title": "MCP en C# : exposer vos propres outils à n'importe quel client IA",
+    "description": "Construire un serveur MCP en C# avec le SDK officiel : un exemple complet avec l'API météo Open-Meteo, sans authentification. Connecté à Claude Desktop en quelques lignes de config.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/02/mcp-csharp-serveur-outils/"
+  },
+  {
+    "title": "Microsoft Agent Framework : premier agent, MCP et workflows multi-agents",
+    "description": "Construire un agent IA avec Microsoft Agent Framework, Ollama et le serveur MCP météo : du hello world au workflow multi-agents, en moins de 20 lignes par exemple.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/03/microsoft-agent-framework-ollama-mcp/"
+  },
+  {
+    "title": "dotnet watch : tu l'utilises pour le hot reload. Tu devrais en faire plus.",
+    "description": "dotnet watch ne sert pas qu'au hot reload. Voici comment l'utiliser pour relancer vos tests automatiquement, surveiller des fichiers non-C#, et gagner du temps au quotidien.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/03/dotnet-watch-au-dela-du-hot-reload/"
+  },
+  {
+    "title": "C'est quoi une Azure Static Web App?",
+    "description": "Premier article d'une série sur Azure Static Web Apps avec Blazor. On crée un projet Blazor WASM et on le déploie sur Azure en quelques minutes.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/04/azure-swa-blazor-introduction/"
+  },
+  {
+    "title": "Le fichier staticwebapp.config.json",
+    "description": "Deuxième article de la série. On explore le fichier staticwebapp.config.json en profondeur : le fallback pour Blazor, les routes, les redirections, les headers et la protection de pages.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/04/azure-swa-blazor-configuration/"
+  },
+  {
+    "title": "Brancher une API Azure Functions",
+    "description": "Troisième article de la série. On ajoute une API Azure Functions à notre projet Blazor WASM, on l'appelle depuis le client sans se battre avec CORS, et on déploie le tout.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/04/azure-swa-blazor-api-functions/"
+  },
+  {
+    "title": "L'authentification intégrée de SWA",
+    "description": "Quatrième article de la série. On explore l'authentification intégrée de SWA : les fournisseurs built-in, le endpoint /.auth/, comment récupérer l'utilisateur dans Blazor et dans l'API.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/04/azure-swa-blazor-authentification/"
+  },
+  {
+    "title": "Développer localement avec le CLI swa",
+    "description": "Cinquième article de la série. On configure le CLI swa pour développer localement avec le proxy, l'API Functions et l'émulation de l'authentification.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/04/azure-swa-blazor-cli-local/"
+  },
+  {
+    "title": "Les preview environments sur les PR",
+    "description": "Sixième et dernier article de la série. On explore les preview environments de SWA : chaque pull request génère un environnement complet avec sa propre URL.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/04/azure-swa-blazor-preview-environments/"
+  },
+  {
+    "title": "Créer une application Blazor avec ML.NET",
+    "description": "Apprenez à intégrer ML.NET dans une application Blazor Server pour construire un outil d'analyse de sentiment avec la classification binaire.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/04/blazor-mlnet/"
+  },
+  {
+    "title": "C'est quoi une skill d'agent IA?",
+    "description": "Les skills donnent à votre agent IA un comportement répétable et portable, sans répéter vos instructions à chaque conversation.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/05/skills-agents-ia/"
+  },
+  {
+    "title": "Comment créer sa propre skill d'agent IA",
+    "description": "Créer une skill d'agent IA, c'est écrire un fichier Markdown. Voici comment structurer ce fichier pour que l'agent la charge au bon moment.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/05/creer-skill-agent-ia/"
+  },
+  {
+    "title": "Function Calling : enseigner des outils à l'assistant",
+    "description": "Remplacer l'injection météo en avance par du function calling : l'assistant appelle les outils seulement quand le LLM en a besoin. ITool, WeatherTool, ToolRegistry et cycle complet avec Claude API.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/05/raspberry-pi-voice-assistant-function-calling/"
+  },
+  {
+    "title": "Mémoire, détection de silence et systemd",
+    "description": "Ajouter la mémoire conversationnelle à l'assistant, remplacer le timer fixe par la détection automatique de silence avec ffmpeg, et configurer systemd pour démarrer au boot.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/05/raspberry-pi-voice-assistant-memory-systemd/"
+  },
+  {
+    "title": "Intégration Ollama et contexte maison",
+    "description": "Remplacer la réponse hardcodée par un vrai appel à Ollama sur le pi-cerveau, avec un system prompt personnalisé pour que l'assistant connaisse votre famille.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/05/raspberry-pi-voice-assistant-ollama/"
+  },
+  {
+    "title": "Bilan, leçons apprises et perspectives v2",
+    "description": "Bilan de la série : ce qui a bien fonctionné, les galères, les leçons apprises, et ce que serait une v2 avec wake word, écran d'état et intégration Home Assistant.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/05/raspberry-pi-voice-assistant-retrospective/"
+  },
+  {
+    "title": "Setup des deux Raspberry Pi",
+    "description": "Comment configurer deux Raspberry Pi 4 pour faire tourner un assistant vocal local : OS Lite, .NET 10, Ollama, Piper TTS et Whisper, tout sur le réseau local.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/05/raspberry-pi-voice-assistant-setup/"
+  },
+  {
+    "title": "Météo en temps réel et swap Claude API",
+    "description": "Brancher Open-Meteo pour donner la météo en temps réel à l'assistant, et swapper entre Ollama et Claude API avec un seul changement dans appsettings.json.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/05/raspberry-pi-voice-assistant-weather-claude/"
+  },
+  {
+    "title": "Worker Service .NET 10 et pipeline audio",
+    "description": "Construire le Worker Service .NET 10 sur le pi-client et valider le pipeline audio complet : bouton GPIO, enregistrement, transcription Whisper et synthèse vocale Piper.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/05/raspberry-pi-voice-assistant-worker-service/"
+  },
+  {
+    "title": "Top 10 des nouveautés de C# 13/14 et .NET 9/10",
+    "description": "Les 10 fonctionnalités de C# 13/14 et .NET 9/10 qui valent vraiment la peine de migrer.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/05/top-10-nouveautes-csharp-dotnet-9-10/"
+  },
+  {
+    "title": "Orchestrer Ollama et Blazor avec .NET Aspire",
+    "description": "Orchestrer une app de chat Blazor avec Ollama via Aspire : Ollama et son modèle comme ressources, le dashboard pour voir l'inférence, et un regard honnête sur ce qui tient (ou pas) en prod.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/06/orchestrer-blazor-ollama-avec-aspire/"
+  },
+  {
+    "title": "Des sorties structurées avec Ollama et .NET",
+    "description": "Comment obtenir du JSON fiable et typé d'un modèle local avec le champ format d'Ollama et GetResponseAsync<T> de Microsoft.Extensions.AI.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/07/sorties-structurees-ollama-dotnet/"
+  },
+  {
+    "title": "Créer un serveur MCP en C# et le brancher dans Claude Code",
+    "description": "Construire un serveur MCP en C# qui enveloppe une API maison, le brancher dans Claude Code, et savoir quand utiliser un serveur MCP plutôt qu'une skill.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/07/serveur-mcp-csharp-claude-code/"
+  },
+  {
+    "title": "arbitres.ca : assigner des arbitres de baseball sans Excel",
+    "description": "Le tour du produit et de la stack derrière arbitres.ca : Blazor WebAssembly, Supabase et Azure Static Web Apps pour gérer l'assignation d'arbitres de baseball.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/08/arbitres-ca-assignation-arbitres-baseball/"
+  },
+  {
+    "title": "Comment j'ai bâti arbitres.ca avec Claude et Copilot",
+    "description": "La méthode derrière arbitres.ca : décider avec l'IA, une spec par fonctionnalité, Claude qui écrit et Copilot qui révise, et des skills qui encodent les pièges du projet.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/08/batir-arbitres-ca-avec-ia/"
+  },
+  {
+    "title": "Tester des composants Blazor avec bUnit",
+    "description": "Ajouter un projet de tests bUnit à une application Blazor et tester le rendu, les événements, les services injectés, AuthorizeView et les appels JavaScript.",
+    "year": 2026,
+    "url": "https://gabrielmongeon.ca/2026/09/tester-composants-blazor-bunit/"
+  }
+]
