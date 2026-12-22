@@ -1,0 +1,58 @@
+@inject GameService Games
+@inject IJSRuntime JS
+
+<article aria-labelledby="@TitleId">
+    <h2 id="@TitleId">@Game.AwayTeam @@ @Game.HomeTeam</h2>
+    <p>@Game.StartTime.ToString("yyyy-MM-dd HH:mm")</p>
+
+    @if (Game.MissingUmpires > 0)
+    {
+        <p class="missing">Manque @Game.MissingUmpires arbitre(s)</p>
+    }
+
+    <AuthorizeView Context="auth">
+        @{ var name = auth.User.Identity!.Name!; }
+        @if (Game.Umpires.Contains(name))
+        {
+            <p>Vous êtes assigné à ce match.</p>
+        }
+        else if (Game.MissingUmpires > 0)
+        {
+            <button @onclick="() => VolunteerAsync(name)" disabled="@(!RendererInfo.IsInteractive)">Me proposer</button>
+        }
+    </AuthorizeView>
+
+    <button @onclick="CopyLinkAsync" disabled="@(!RendererInfo.IsInteractive)">Copier le lien</button>
+    <span role="status">@message</span>
+</article>
+
+@code {
+    private string? message;
+
+    [Parameter, EditorRequired]
+    public Game Game { get; set; } = default!;
+
+    [Parameter]
+    public EventCallback OnVolunteer { get; set; }
+
+    private string TitleId => $"match-{Game.Id}";
+
+    private async Task VolunteerAsync(string name)
+    {
+        await Games.VolunteerAsync(Game.Id, name);
+        await OnVolunteer.InvokeAsync();
+    }
+
+    private async Task CopyLinkAsync()
+    {
+        try
+        {
+            await JS.InvokeVoidAsync("navigator.clipboard.writeText", $"https://arbitres.example/matchs/{Game.Id}");
+            message = "Lien copié";
+        }
+        catch (JSException)
+        {
+            message = "Le lien n'a pas pu être copié.";
+        }
+    }
+}

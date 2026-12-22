@@ -1,0 +1,31 @@
+name: Tests Playwright
+
+on:
+  push:
+    branches: [main]
+    paths: ['dotnet/blazor/blazor-playwright-testing/**', '.github/workflows/blazor-playwright-testing.yml']
+  pull_request:
+    paths: ['dotnet/blazor/blazor-playwright-testing/**', '.github/workflows/blazor-playwright-testing.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: dotnet/blazor/blazor-playwright-testing
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 11.0.x
+      - run: dotnet build
+      - run: pwsh Arbitres.Web.EndToEndTests/bin/Debug/net11.0/playwright.ps1 install --with-deps chromium
+      - run: dotnet test --no-build
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: traces
+          path: dotnet/blazor/blazor-playwright-testing/Arbitres.Web.EndToEndTests/bin/Debug/net11.0/traces
