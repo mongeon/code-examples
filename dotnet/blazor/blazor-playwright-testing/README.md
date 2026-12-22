@@ -2,7 +2,7 @@
 
 A small Blazor Web App (upcoming baseball games that need umpires) and end-to-end tests written with [Playwright for .NET](https://playwright.dev/dotnet/) and xUnit v3. The tests cover what bUnit doesn't: the login, the JavaScript, the CSS and the navigation between pages.
 
-Companion code for the blog post [Tester une application Blazor avec Playwright](https://gabrielmongeon.ca/2027/03/tester-application-blazor-playwright/) (in French, published on March 23, 2027). For component tests, see [blazor-bunit-testing](../blazor-bunit-testing).
+Companion code for the blog post [Testing a Blazor application with Playwright](https://gabrielmongeon.ca/en/2027/03/testing-blazor-application-playwright/) ([version française](https://gabrielmongeon.ca/2027/03/tester-application-blazor-playwright/)), published on March 23, 2027. For component tests, see [blazor-bunit-testing](../blazor-bunit-testing).
 
 ## Project Structure
 
