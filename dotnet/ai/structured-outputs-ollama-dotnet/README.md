@@ -2,7 +2,7 @@
 
 A minimal console app showing how to get reliable, typed JSON from a local model with Ollama's `format` field and `Microsoft.Extensions.AI`'s `GetResponseAsync<T>`.
 
-Companion code for the blog post: [Structured Outputs with Ollama and .NET](https://www.gabrielmongeon.ca/en/blog/structured-outputs-ollama-dotnet)
+Companion code for the blog post: [Structured Outputs with Ollama and .NET](https://gabrielmongeon.ca/en/2026/07/structured-outputs-ollama-dotnet/)
 
 ## Project Structure
 

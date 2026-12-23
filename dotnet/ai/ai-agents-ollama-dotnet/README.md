@@ -201,7 +201,7 @@ Combine web search, code execution, and RAG for complex research.
 
 ## Resources
 
-- [Blog Post: Building AI Agents with Ollama and .NET](https://www.gabrielmongeon.ca/blog/ai-agents-ollama-dotnet)
+- [Blog Post: Building AI Agents with Ollama and .NET](https://gabrielmongeon.ca/en/2025/12/ai-agents-ollama-dotnet/)
 - [Ollama Documentation](https://github.com/ollama/ollama)
 - [ReAct Paper](https://arxiv.org/abs/2210.03629)
 - [Function Calling Guide](https://platform.openai.com/docs/guides/function-calling)
