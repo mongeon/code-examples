@@ -1,0 +1,50 @@
+:root {
+    color-scheme: light dark;
+    --texte: light-dark(#1b2b30, #e6eef0);
+    --fond: light-dark(#ffffff, #10242a);
+    --carte: light-dark(#f1f6f7, #17343c);
+    --accent: light-dark(#9a4f00, #f0b063);
+    --lien: light-dark(#0b5c66, #86d0c9);
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    color: var(--texte);
+    background: var(--fond);
+}
+
+main {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+h1:focus {
+    outline: none;
+}
+
+a {
+    color: var(--lien);
+}
+
+article {
+    margin: 1rem 0;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    background: var(--carte);
+}
+
+article h2 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.missing {
+    color: var(--accent);
+}
+
+label {
+    display: block;
+    margin: 0.5rem 0;
+}

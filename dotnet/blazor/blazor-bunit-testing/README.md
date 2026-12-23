@@ -2,7 +2,7 @@
 
 A small Blazor Server app (a list of upcoming baseball games that need umpires) and an xUnit test project that tests its components with [bUnit](https://bunit.dev/): rendering, events, injected services, `AuthorizeView` and JavaScript interop.
 
-Companion code for the blog post: [Testing Blazor components with bUnit](https://www.gabrielmongeon.ca/en/blog/testing-blazor-components-bunit) ([version française](https://www.gabrielmongeon.ca/blog/tester-composants-blazor-bunit))
+Companion code for the blog post: [Testing Blazor components with bUnit](https://gabrielmongeon.ca/en/2026/09/testing-blazor-components-bunit/) ([version française](https://gabrielmongeon.ca/2026/09/tester-composants-blazor-bunit/))
 
 ## Project Structure
 

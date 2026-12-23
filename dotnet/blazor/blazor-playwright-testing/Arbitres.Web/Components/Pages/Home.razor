@@ -1,0 +1,20 @@
+@page "/"
+
+<PageTitle>Matchs à venir</PageTitle>
+
+<h1>Matchs à venir</h1>
+
+<AuthorizeView>
+    <Authorized>
+        <form method="post" action="deconnexion">
+            <AntiforgeryToken />
+            Bonjour @context.User.Identity?.Name
+            <button>Se déconnecter</button>
+        </form>
+    </Authorized>
+    <NotAuthorized>
+        <a href="connexion">Se connecter</a>
+    </NotAuthorized>
+</AuthorizeView>
+
+<GameList @rendermode="InteractiveServer" />

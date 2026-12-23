@@ -1,0 +1,50 @@
+@page "/connexion"
+@using System.Security.Claims
+@using Microsoft.AspNetCore.Authentication
+@using Microsoft.AspNetCore.Authentication.Cookies
+@inject NavigationManager Navigation
+
+<PageTitle>Connexion</PageTitle>
+
+<h1>Connexion</h1>
+
+<form method="post" @formname="login" @onsubmit="LoginAsync">
+    <AntiforgeryToken />
+    <label>Nom <input name="Input.Name" autocomplete="username" required /></label>
+    <label>Mot de passe <input name="Input.Password" type="password" autocomplete="current-password" required /></label>
+    <button>Se connecter</button>
+    @if (error is not null)
+    {
+        <p role="alert">@error</p>
+    }
+</form>
+
+@code {
+    private string? error;
+
+    [CascadingParameter]
+    private HttpContext HttpContext { get; set; } = default!;
+
+    [SupplyParameterFromForm]
+    private LoginInput? Input { get; set; }
+
+    private async Task LoginAsync()
+    {
+        // Mot de passe de démonstration. Une vraie application utiliserait ASP.NET Core Identity ou un service externe.
+        if (Input is not { Name: not "", Password: "demo" })
+        {
+            error = "Nom ou mot de passe invalide.";
+            return;
+        }
+
+        var identity = new ClaimsIdentity([new Claim(ClaimTypes.Name, Input.Name)], CookieAuthenticationDefaults.AuthenticationScheme);
+        await HttpContext.SignInAsync(new ClaimsPrincipal(identity));
+        Navigation.NavigateTo("");
+    }
+
+    private class LoginInput
+    {
+        public string Name { get; set; } = "";
+        public string Password { get; set; } = "";
+    }
+}

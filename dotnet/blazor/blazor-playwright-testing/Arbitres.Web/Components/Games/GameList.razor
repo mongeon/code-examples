@@ -1,0 +1,14 @@
+@inject GameService Games
+
+@foreach (var game in games)
+{
+    <GameCard Game="game" OnVolunteer="LoadAsync" @key="game.Id" />
+}
+
+@code {
+    private Game[] games = [];
+
+    protected override Task OnInitializedAsync() => LoadAsync();
+
+    private async Task LoadAsync() => games = await Games.GetUpcomingGamesAsync();
+}

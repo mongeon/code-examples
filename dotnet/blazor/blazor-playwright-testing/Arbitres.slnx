@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Arbitres.Web.EndToEndTests/Arbitres.Web.EndToEndTests.csproj" />
+  <Project Path="Arbitres.Web/Arbitres.Web.csproj" />
+</Solution>
