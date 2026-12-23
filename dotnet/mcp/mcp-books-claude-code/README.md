@@ -2,7 +2,7 @@
 
 A C# MCP (Model Context Protocol) server that wraps a small internal API — a personal reading tracker — and plugs into Claude Code.
 
-Companion code for the blog post: [Build an MCP server in C# and plug it into Claude Code](https://www.gabrielmongeon.ca/en/blog/mcp-server-csharp-claude-code)
+Companion code for the blog post: [Build an MCP server in C# and plug it into Claude Code](https://gabrielmongeon.ca/en/2026/07/mcp-server-csharp-claude-code/)
 
 ## Project Structure
 

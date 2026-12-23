@@ -88,7 +88,7 @@ User Question
 
 ## Related Blog Post
 
-Companion code for the blog post: [Microsoft Agent Framework: First Agent, MCP, and Multi-Agent Workflows](https://www.gabrielmongeon.ca/en/blog/microsoft-agent-framework-ollama-mcp)
+Companion code for the blog post: [Microsoft Agent Framework: First Agent, MCP, and Multi-Agent Workflows](https://gabrielmongeon.ca/en/2026/03/microsoft-agent-framework-ollama-mcp/)
 
 ## License
 

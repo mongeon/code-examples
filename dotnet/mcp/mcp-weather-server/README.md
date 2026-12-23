@@ -2,7 +2,7 @@
 
 A minimal MCP (Model Context Protocol) server in C# that exposes a weather tool using the [Open-Meteo](https://open-meteo.com/) public API — no key required.
 
-Companion code for the blog post: [MCP in C#: Exposing Your Own Tools to Any AI Client](https://www.gabrielmongeon.ca/en/blog/mcp-csharp-weather-server)
+Companion code for the blog post: [MCP in C#: Exposing Your Own Tools to Any AI Client](https://gabrielmongeon.ca/en/2026/02/mcp-csharp-weather-server/)
 
 ## Project Structure
 
